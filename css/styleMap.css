@@ -65,7 +65,7 @@ body {
 	align-items: flex-start;
 	flex-direction: column;
 	text-align: left;
-	width: 100%;
+	width: 90%;
 	max-width: 540px;
 	margin-left: 10%;
 }
@@ -145,7 +145,7 @@ button:hover {
     }
 
     button {
-        width: 100%;
+        width: calc(100% - 20px);
     }
 
     #container-menu {
@@ -214,7 +214,7 @@ button:hover {
 	border-radius: 16px;
 	background-color: #52796f;
     height: 60vh;
-    width: 100%;
+    width: calc(100% - 32px);
 }
 
 /* Night Mode */
@@ -230,7 +230,8 @@ body.night-mode .side-menu p {
 
 body.night-mode button,
 body.night-mode .head,
-body.night-mode .side-menu  {
+body.night-mode .side-menu,
+body.night-mode #container-map {
 	background-color: #243342;
 	color: #ecf0f1;
 }

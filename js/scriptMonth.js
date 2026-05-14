@@ -66,7 +66,7 @@ document.getElementById('get-location').addEventListener('click', function () {
 
             let timeZone = currentDate.getTimezoneOffset() / -60;
             // Fix timezone adjustment by subtracting 1 hour
-            //timeZone -= 1;
+            timeZone -= 1;
             const year = currentDate.getFullYear();
             const month = currentDate.getMonth();
             console.log(month);

@@ -15,7 +15,6 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 
-// Check if mosques are available
 if (window.mosques && Array.isArray(window.mosques)) {
     // Loop through the array and add markers for each mosque
     window.mosques.forEach(function (mosque) {
@@ -31,9 +30,9 @@ document.getElementById('get-location').addEventListener('click', function () {
             const latitude = position.coords.latitude;
             const longitude = position.coords.longitude;
 
-            // Create a custom icon for the user's location
+            // Icon for the user's location
             var userIcon = L.icon({
-                iconUrl: '../images/user4.png',
+                iconUrl: '../images/user2.png',
                 iconSize: [32, 32],
                 iconAnchor: [16, 32],
                 popupAnchor: [0, -32],
@@ -41,7 +40,7 @@ document.getElementById('get-location').addEventListener('click', function () {
                 className: 'custom-user-marker'
             });
 
-            // Create a marker for user's location and add to the map
+            // Marker for user's location
             var userMarker = L.marker([latitude, longitude], { icon: userIcon }).addTo(map)
                 .bindPopup("<b>Your Location</b>").openPopup();
 
@@ -79,6 +78,7 @@ const localTime = new Date().getHours();
 if (localTime >= 18 || localTime < 6) {
     document.body.classList.add('night-mode');
     document.getElementById('menu').src = "../images/menu1.png";
+
 } else {
     document.body.classList.remove('night-mode');
     document.getElementById('menu').src = "../images/menu.png";

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" class="js-loading">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prayer Time Web App</title>
+
+    <!-- Stile -->
+    <link rel="stylesheet" href="../css/styleCompass.css">
+
+    <script src="../js/PrayTimes.js"></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="head">
+            <div id="container-menu">
+                <img id="menu" src="../images/menu.png" alt="home">
+            </div>
+            <div class="title">
+                <h1>Prayer Time Web App</h1>
+                <p>By Tortellinis</p>
+            </div>
+
+        </div>
+        <h1 class="title">Qibla Compass</h1>
+        <button id="get-location">Get Location</button>
+        <!-- Compass Section -->
+         <div id="arrow-container">
+            <img src="../images/arrow.png" alt="Arrow Icon" id="arrow2-icon">
+         </div>
+        <div class="compass-container">
+            <div class="compass-box" id="compass-box">
+                <div class="compass-dial">
+                    <div class="compass-center">
+                        <div id="arrow-box">
+                            <img src="../images/arrow.png" alt="Arrow Icon" id="arrow-icon">
+                        </div>
+                        <div id="kaaba-box">
+                            <img src="../images/kaaba.png" alt="Kaaba Icon" id="kaaba-icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar menu -->
+        <div class="side-menu" id="side-menu">
+            <a href="../index.html">
+                <p>Home</p>
+            </a>
+            <a href="day.html">
+                <p>Prayer Times per Day</p>
+            </a>
+            <a href="month.html">
+                <p>Prayer Times per Month</p>
+            </a>
+            <a href="map.html">
+                <p>Mosques Map</p>
+            </a>
+            <a href="compass.html">
+                <p>Qibla Compass</p>
+            </a>
+        </div>
+
+        <!-- Scripts -->
+        <script src="../js/compass.js"></script>
+</body>
+</html>
