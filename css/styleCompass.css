@@ -68,7 +68,7 @@ body {
     left: 0;
 }
 
-#qibla-box, #arrow-box {
+#kaaba-box, #arrow-box {
     position: absolute;
     top: 0;
     left: 0;
@@ -79,7 +79,7 @@ body {
     align-items: center;
 }
 
-#qibla-icon {
+#kaaba-icon {
     width: 60px;
     height: auto;
     z-index: 1;

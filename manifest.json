@@ -1,0 +1,15 @@
+{
+  "name": "Salaat Times",
+  "short_name": "Salaat",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#b0bda8",
+  "theme_color": "#84a98c",
+  "icons": [
+    {
+      "src": "images/main_logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}
