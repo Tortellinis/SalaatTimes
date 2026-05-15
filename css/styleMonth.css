@@ -143,7 +143,7 @@ button {
 
 button:hover {
   background-color: #354f52;
-  scale: 110% 110%;
+  scale: 98% 98%;
   transition-duration: 300ms;
 }
 
@@ -215,7 +215,7 @@ small {
 }
 
 .col-1 {
-  flex-basis: 20%;
+  flex-basis: 15%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -227,7 +227,7 @@ small {
 .col-5,
 .col-6,
 .col-7 {
-  flex-basis: 16%;
+  flex-basis: 14%;
   display: flex;
   justify-content: center;
   align-items: center;

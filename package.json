@@ -1,0 +1,31 @@
+{
+  "name": "salaattimes",
+  "version": "1.0.0",
+  "description": "Original js file for calculating times from [PrayerTimes.org](https://www.prayertimes.org/)",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tortellinis/SalaatTimes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tortellinis/SalaatTimes/issues"
+  },
+  "homepage": "https://github.com/Tortellinis/SalaatTimes#readme",
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "@capacitor/filesystem": "^8.1.2",
+    "@capacitor/share": "^8.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}

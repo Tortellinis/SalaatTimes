@@ -278,6 +278,7 @@ body.night-mode .side-menu {
 body.night-mode button:hover {
 	background-color: #233241;
 	color: #ecf0f1;
+    scale: 98% 98%;
 }
 
 body.night-mode .side-menu p:hover {

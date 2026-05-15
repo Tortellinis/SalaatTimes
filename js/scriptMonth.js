@@ -153,7 +153,7 @@ document.getElementById('get-location').addEventListener('click', function () {
             document.getElementById('download-pdf').style.display = 'block';
 
             // Print table PDF
-            document.getElementById('download-pdf').addEventListener('click', function () {
+            document.getElementById('download-pdf').onclick = function () {
                 const { jsPDF } = window.jspdf;
                 const doc = new jsPDF();
 
@@ -180,9 +180,44 @@ document.getElementById('get-location').addEventListener('click', function () {
                 // Create name with month and year
                 const filename = `prayer_times_${nameMonth}_${year}.pdf`;
 
-                // Save PDF
-                doc.save(filename);
-            });
+                if (window.CapacitorPlugins && window.Capacitor && window.Capacitor.isNativePlatform()) {
+                    const { Filesystem, Directory } = window.CapacitorPlugins;
+                    const base64Data = doc.output('datauristring').split(',')[1];
+                    
+                    // Request storage permissions first
+                    Filesystem.requestPermissions().then(() => {
+                        return Filesystem.writeFile({
+                            path: 'Download/' + filename,
+                            data: base64Data,
+                            directory: Directory.ExternalStorage
+                        });
+                    }).then(result => {
+                        alert('PDF saved to your Downloads folder!');
+                    }).catch(err => {
+                        console.error('Error saving file natively:', err);
+                        alert('Could not save PDF. Please check storage permissions.');
+                    });
+                } else {
+                    // Convert PDF to Blob and try to share natively (Web)
+                    const blob = doc.output('blob');
+                    
+                    try {
+                        const file = new File([blob], filename, { type: 'application/pdf' });
+                        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                            navigator.share({
+                                files: [file],
+                                title: 'Prayer Times PDF',
+                                text: `Prayer times for ${nameMonth} ${year}`
+                            }).catch((error) => console.log('Error sharing', error));
+                        } else {
+                            doc.save(filename);
+                        }
+                    } catch (e) {
+                        // Fallback if File constructor fails
+                        doc.save(filename);
+                    }
+                }
+            };
 
         }, function (error) {
             // Handle error in getting geolocation
